@@ -1,0 +1,28 @@
+@baseUrl = https://localhost:7179
+### Weather Service Interface
+GET {{baseUrl}}/weather/city/New York
+
+
+### Dependency Injection Service Interface
+GET {{baseUrl}}/dependency/single
+
+
+
+### Multiple  Dependency Injection Service Interface
+GET {{baseUrl}}/dependency/multiple
+
+### Get All Registered Services
+GET {{baseUrl}}/dependency-count
+
+
+### Payment Service Interface
+GET {{baseUrl}}/payment/pay/100
+
+### Service Lifetime singleton
+GET {{baseUrl}}/lifetime/singleton
+
+### Service Lifetime scope
+GET {{baseUrl}}/lifetime/scope
+
+### Service Lifetime transient
+GET {{baseUrl}}/lifetime/transient
